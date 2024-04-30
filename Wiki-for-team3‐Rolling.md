@@ -10,7 +10,24 @@
 # 폴더구조(folder structure)
 
 ```javascript
-code
+public
+  - index.html
+src
+	- api
+		- api.jsx
+  - assets
+	  - 이미지 파일
+  - Hooks
+    - 커스텀훅.jsx
+  - compnnets
+	  - 공용 컴포넌트.js
+  - pages
+    - 컴포넌트.jsx
+  - utils
+		- 유틸파일
+	- index.js
+	- App.js
+	- eslintrc.cjs
 ```
 
 ![001379 - CS](https://github.com/codeit-team-3/Rolling/assets/113002590/937a3228-9875-4a41-b044-332e13481695)
