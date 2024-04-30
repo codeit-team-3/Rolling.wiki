@@ -24,9 +24,9 @@ src
   - 공용 컴포넌트.js
  - pages
   - 컴포넌트.jsx
-- utils
- - 유틸파일
-- index.js
-- App.js
-- eslintrc.cjs
+ - utils
+  - 유틸파일
+ - index.js
+ - App.js
+ - eslintrc.cjs
 ``` 
